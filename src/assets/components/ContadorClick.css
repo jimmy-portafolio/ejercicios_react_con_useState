@@ -1,0 +1,38 @@
+/* ClickCounter.css */
+.click-counter {
+    text-align: center;
+    padding: 20px;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.click-area {
+    background-color: #007bff;
+    color: white;
+    padding: 40px;
+    margin: 20px 0;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.1s ease;
+}
+
+.click-area:active {
+    transform: scale(0.95);
+}
+
+.contador-numero {
+    font-size: 2em;
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
